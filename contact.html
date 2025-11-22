@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://www.themealdb.com">
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="contact-page">
+  <!-- Side Navigation (copied from index.html ) -->
+  <nav id="sideNav" class="d-flex">
+    <div class="nav-content d-flex flex-column justify-content-between p-4 bg-dark text-white">
+      <ul class="list-unstyled overflow-hidden">
+        <li><a href="#" class="nav-link py-2 position-relative cursor-pointer" data-type="search">Search</a></li>
+        <li><a href="#" class="nav-link py-2 position-relative cursor-pointer" data-type="categories">Categories</a></li>
+        <li><a href="#" class="nav-link py-2 position-relative cursor-pointer" data-type="area">Area</a></li>
+        <li><a href="#" class="nav-link py-2 position-relative cursor-pointer" data-type="ingredients">Ingredients</a></li>
+        <li><a href="contact.html" class="nav-link py-2 position-relative cursor-pointer" data-type="contact">Contact Us</a></li>
+      </ul>
+      <div>
+        <div class="social-links mb-2">
+          <i class="fab fa-facebook-f mx-1"></i>
+          <i class="fab fa-twitter mx-1"></i>
+          <i class="fa-solid fa-globe mx-1"></i>
+        </div>
+        <p class="copyright-text">Copyright Â© 2019 All Rights
+Reserved.</p>
+      </div>
+    </div>
+    <div class="nav-tab p-2 bg-white d-flex flex-column justify-content-between align-items-center">
+      <img src="./images/logo.png" alt="Logo" class="w-100">
+      <i class="fa-solid fa-bars menu-toggle-icon fs-2 cursor-pointer"></i>
+      <div>
+        <i class="fa-solid fa-globe"></i>
+        <i class="fa-solid fa-share-nodes"></i>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div id="loader" class="d-flex justify-content-center align-items-center d-none">
+    <i class="fa-solid fa-spinner fa-spin-pulse fa-4x text-white"></i>
+  </div>
+
+  
+  <div id="mealDisplay" class="d-none container py-5"></div>
+
+  <div class="contact-wrapper py-5">
+    <div class="contact-box">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <input id="nameInput" type="text" class="form-control" placeholder="Enter Your Name" />
+          <div id="nameAlert" class="alert alert-danger d-none">Special characters and numbers not allowed</div>
+        </div>
+        <div class="col-md-6">
+          <input id="emailInput" type="email" class="form-control" placeholder="Enter Your Email" />
+          <div id="emailAlert" class="alert alert-danger d-none">Email not valid example@domain.com</div>
+        </div>
+        <div class="col-md-6">
+          <input id="phoneInput" type="text" class="form-control" placeholder="Enter Your Phone" />
+          <div id="phoneAlert" class="alert alert-danger d-none">Enter valid Phone Number</div>
+        </div>
+        <div class="col-md-6">
+          <input id="ageInput" type="number" class="form-control" placeholder="Enter Your Age" />
+          <div id="ageAlert" class="alert alert-danger d-none">Enter valid age</div>
+        </div>
+        <div class="col-md-6">
+          <input id="passwordInput" type="password" class="form-control" placeholder="Enter Your Password" />
+          <div id="passwordAlert" class="alert alert-danger d-none">Minimum 8 chars, at least one letter & one number</div>
+        </div>
+        <div class="col-md-6">
+          <input id="repasswordInput" type="password" class="form-control" placeholder="Repassword" />
+          <div id="repasswordAlert" class="alert alert-danger d-none">Passwords must match</div>
+        </div>
+        <div class="col-12 submit-row">
+          <button id="submitBtn" disabled class="btn btn-outline-danger">Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/contact.js"></script>
+</body>
+</html>
